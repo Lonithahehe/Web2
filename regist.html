@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>reg</title>
+</head>
+<body>
+<h3>Registration For examination</h3>
+<form method="Post" action="process.PHP">
+	<fieldset>
+		<div> Student Name<input type="Text" name="Sname"></div>
+		<p>
+			<div>
+				Select examination Module <BR> <input type="checkbox" name="ICT">ICT
+										  <br> <input type="checkbox" name="English">English
+										  <br> <input type="checkbox" name="IQ">IQ
+			</div>
+		</p>
+		<p>
+			Prefered Medium <input type="radio" name="medium" name="Sinhala">Sinhala
+							<input type="radio" name="medium" name="Tamil">Tamil
+							<input type="radio" name="medium" name="English">English
+		</p>
+		<p>
+		select Test Center 
+			<select name="Select test center">
+					<option value="Colombo">Colombo</option>
+					<option value="Matara">Matara</option>
+					<option value="Jaffna"> Jaffna</option>
+			</select>
+		</p>
+		<input type="submit" value="submit">
+	</fieldset>
+	
+</form>
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Form1</title>
+</head>
+<body>
+<form action="Process.php" method="post">
+First Name<input type="text" name="Fname" required size="15" maxlength="20" placeholder="Enter First Name"><br><br>
+Last Name<input type="text" name="Lname" required size="15" maxlength="20" placeholder="Enter First Name"><br><br>
+Email <input type="email" name="Email"><br><br>
+Date of Birth<input type="Date" name="DOB"><br><br>
+Gender<input type="Radio" name="Gender" value="Male" checked>Male
+<input type="Radio" name="Gender" value="Female"> Female<br><br>
+Subject<input type="Checkbox" name="ICT" checked>ICT
+<input type="Checkbox" name="Maths">Maths
+<input type="Checkbox" name="Physics">physics <br><br>
+Medium <select name="Medium">
+			<option value="English">English</option>
+			<option value="sinhala" selected>Sinhala</option>
+			<option value="Tamil">Tamil</option>
+		</select><br><br>
+Upload Your Doc <input type="File" name="Doc"><br><br>
+Comments <textarea name="Comments" rows="10" cols="20"></textarea><br><br>
+<input type="Submit" name="Sub1" value="Submit">
+<input type="reset" name="Reset" Value="Cancel"><br><br>
+
+</form>
+</body>
+</html>
